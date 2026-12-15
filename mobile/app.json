@@ -37,6 +37,17 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "e5179a9e-ec7b-40c6-9735-ef70242afd99"
+      }
+    },
+    "owner": "matlyfe"
   }
 }
