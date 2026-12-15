@@ -2,6 +2,7 @@
 .env
 *.env
 .env.*
+!.env.example
 
 # Node (якщо бекенд на Node)
 backend/node_modules/
